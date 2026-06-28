@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Extract 2"
+  short_description: "Extract mechanism-first reference manuals from local repos"
+  default_prompt: "Use $github-extract2 to run Round A analysis-and-plan, then Round B mechanism-first manual extraction from a cloned local reference project."
